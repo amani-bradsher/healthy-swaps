@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="logo.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.4841611"
+     inkscape:cx="261.76404"
+     inkscape:cy="411.34349"
+     inkscape:window-width="1920"
+     inkscape:window-height="1051"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <marker
+       markerWidth="1.04999995"
+       markerHeight="0.99999995"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       id="CapRibbon1"
+       viewBox="0 0 1.05 1"
+       inkscape:stockid="Ribbon cap"
+       style="overflow:visible"
+       preserveAspectRatio="xMidYMid"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       markerUnits="userSpaceOnUse">
+      <path
+         style="fill:context-stroke;stroke-linecap:butt"
+         d="M 0,-1 H 2 L 1,0 2,1 H 0 L -0.1,0 Z"
+         sodipodi:nodetypes="sssssscsss"
+         transform="scale(0.5)"
+         id="path62" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="ConcaveTriangle"
+       refX="1"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1.5"
+       markerHeight="3"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="none"
+       markerUnits="userSpaceOnUse">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path7" />
+    </marker>
+    <inkscape:path-effect
+       effect="skeletal"
+       id="path-effect19"
+       is_visible="true"
+       lpeversion="1"
+       pattern="M 0,4.9921382 C 0,2.2364779 2.2364779,0 4.9921382,0 c 2.7556604,0 4.9921383,2.2364779 4.9921383,4.9921382 0,2.7556604 -2.2364779,4.9921383 -4.9921383,4.9921383 C 2.2364779,9.9842765 0,7.7477986 0,4.9921382 Z"
+       copytype="single_stretched"
+       prop_scale="1"
+       scale_y_rel="false"
+       spacing="0"
+       normal_offset="0"
+       tang_offset="0"
+       prop_units="false"
+       vertical_pattern="false"
+       hide_knot="false"
+       fuse_tolerance="0" />
+    <inkscape:path-effect
+       effect="spiro"
+       id="path-effect18"
+       is_visible="true"
+       lpeversion="1" />
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect17"
+       is_visible="true"
+       lpeversion="1.3"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false"
+       uniform="false" />
+    <marker
+       style="overflow:visible"
+       id="ConcaveTriangle-1"
+       refX="1"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1.5"
+       markerHeight="3"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="none"
+       markerUnits="userSpaceOnUse">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path7-4" />
+    </marker>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:25.4px;font-family:'Eras Demi ITC';-inkscape-font-specification:'Eras Demi ITC Bold';letter-spacing:-1.01071px;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:92.9168;display:inline;fill:#71c837;stroke-width:0.264583"
+       x="33.515007"
+       y="123.0072"
+       id="text1"
+       transform="translate(21.933893,7.5634112)"><tspan
+         x="33.515007"
+         y="123.0072"
+         id="tspan9"><tspan
+           style="letter-spacing:-1.5584px"
+           id="tspan2">He</tspan><tspan
+           dx="-0.54769111"
+           id="tspan4">alt</tspan><tspan
+           dx="0.50005734"
+           style="letter-spacing:-1.51077px"
+           id="tspan5">hy</tspan></tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:25.454px;font-family:'Eras Demi ITC';-inkscape-font-specification:'Eras Demi ITC';letter-spacing:-1.68367px;writing-mode:lr-tb;direction:ltr;fill:#008000;stroke-width:1.965;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;paint-order:markers stroke fill"
+       x="63.80883"
+       y="147.89864"
+       id="text3"
+       transform="matrix(1.0021217,-0.00226014,0.00247874,0.99787718,0,0)"><tspan
+         id="tspan3"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Eras Demi ITC';-inkscape-font-specification:'Eras Demi ITC Bold';letter-spacing:-1.68367px;fill:#ff872a;fill-opacity:1;stroke:#f9f9f9;stroke-width:1.965;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;paint-order:markers stroke fill"
+         x="63.80883"
+         y="147.89864"
+         sodipodi:role="line">Swaps</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:25.4px;font-family:'Eras Demi ITC';-inkscape-font-specification:'Eras Demi ITC Bold';letter-spacing:-1.5584px;writing-mode:lr-tb;direction:ltr;opacity:0;fill:#000080;fill-opacity:1;stroke:#f9f9f9;stroke-width:2.165;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:2.165, 6.49499;stroke-dashoffset:0;paint-order:stroke markers fill"
+       x="60.003059"
+       y="87.483452"
+       id="text19"><tspan
+         sodipodi:role="line"
+         id="tspan19"
+         style="stroke-width:2.165"
+         x="60.003059"
+         y="87.483452">e</tspan></text>
+    <path
+       style="opacity:1;fill:#ffffff;fill-opacity:0;stroke:#43b04e;stroke-width:3.42663;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#ConcaveTriangle);paint-order:stroke markers fill;marker-start:"
+       id="path19"
+       sodipodi:type="arc"
+       sodipodi:cx="96.315651"
+       sodipodi:cy="117.26637"
+       sodipodi:rx="38.990067"
+       sodipodi:ry="21.288317"
+       sodipodi:start="3.572689"
+       sodipodi:end="5.8433623"
+       sodipodi:arc-type="arc"
+       d="M 60.892857,108.37069 A 38.990067,21.288317 0 0 1 96.145525,95.978259 38.990067,21.288317 0 0 1 131.59492,108.20225"
+       sodipodi:open="true" />
+    <path
+       style="fill:#aa4400;fill-opacity:0;stroke:#e3ac1e;stroke-width:3.26405609;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#ConcaveTriangle-1);paint-order:stroke markers fill;marker-start:url(#CapRibbon1)"
+       id="path19-22"
+       sodipodi:type="arc"
+       sodipodi:cx="-99.381508"
+       sodipodi:cy="-146.64035"
+       sodipodi:rx="37.162304"
+       sodipodi:ry="20.263605"
+       sodipodi:start="3.572689"
+       sodipodi:end="5.8433623"
+       sodipodi:arc-type="arc"
+       d="m -133.14376,-155.10784 a 37.162304,20.263605 0 0 1 33.600101,-11.79592 37.162304,20.263605 0 0 1 33.787608,11.63559"
+       sodipodi:open="true"
+       transform="matrix(-0.99994537,0.01045267,-0.00216221,-0.99999766,0,0)"
+       inkscape:transform-center-x="-14.626384"
+       inkscape:transform-center-y="10.659295" />
+  </g>
+</svg>
