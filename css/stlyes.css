@@ -72,6 +72,39 @@ body {
 }
 
 
+/* Style rules for footer */
+footer {
+    background-color: #43852e;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+}
+
+footer h2 {
+    font-size: 1.5em;
+}
+
+footer p {
+    font-size: 0.9em;
+    padding: 5px;
+}
+
+footer a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+footer .disclaimer,
+footer .copyright {
+    font-size: 0.8em;
+}
+
+
 
 
 
@@ -83,8 +116,13 @@ body {
     line-height: 1.5;
 }
 
-.home h1, .home h2, .home h3 {
+.home h1, .green {
     color: #43852e;
+    margin: 15px 0;
+}
+
+ .home h2 , .yellow {
+    color: #d0a841;
     margin: 15px 0;
 }
 
@@ -106,6 +144,8 @@ body {
     text-decoration: none;
 }
 
+/* Style rule for steps*/
+
 .steps {
     display: flex;
     flex-wrap: wrap;
@@ -113,12 +153,20 @@ body {
     gap: 15px;
 }
 
-.step {
+.step_G {
     border: 2px solid #43852e;
     border-radius: 10px;
     padding: 20px;
     width: 250px;
 }
+
+.step_Y  {
+    border: 2px solid #d0a841;
+    border-radius: 10px;
+    padding: 20px;
+    width: 250px;
+}
+
 
 /* Style rules for Start Swapping */
 .swap-button {
@@ -144,10 +192,17 @@ body {
     font-family: Arial, sans-serif;
 }
 
-.swaps h1, .swaps h2 {
+.swaps h1 {
     color: #43852e;
     margin: 20px 0;
 }
+
+.swaps h2 {
+    color: #d0a841;
+    margin: 20px 0;
+}
+
+
 
 /* Food and restaurant links */
 .swap-options a {
@@ -213,16 +268,17 @@ body {
     color: #43852e;
 }
 
-.about h3 {
+.about h3 ,.about h4{
     color: #d0a841;
     margin: 20px 0 10px;
+    
 }
-
 
 
 .about ul {
     margin: 15px 30px;
     list-style-type: disc;
+    
 }
 
 .swap-button {
@@ -257,6 +313,16 @@ body {
     margin: 15px 0;
 }
 
+.contact h2 {
+    color: #d0a841;
+    text-align: center;
+    margin: 15px 0;
+}
+
+.contact p {
+    text-align: center;
+}
+
 /* Style rules for contact form */
 .contact form {
     max-width: 500px;
@@ -269,6 +335,7 @@ body {
 .contact label {
     display: block;
     font-weight: bold;
+    text-align: center;
 }
 
 .contact input, .contact select, .contact textarea {
@@ -285,34 +352,68 @@ body {
 
 
 
-/* Style rules for footer */
-footer {
-    background-color: #43852e;
-    color: #ffffff;
+
+
+/* Style rules for responsive images */
+img {
+    max-width: 100%;
+}
+
+/* Media query for mobile viewport */
+@media screen and (max-width: 600px) {
+
+    .heading {
+    flex-direction: column;
+    height: auto;
     text-align: center;
-    padding: 20px;
-}
+    padding: 15px;
+    }
 
-footer h2 {
-    font-size: 1.5em;
-}
+    .logo {
+    width: 150px;
+    margin: 0 auto;
+    }
 
-footer p {
-    font-size: 0.9em;
-    padding: 5px;
-}
-
-footer a {
-    color: #ffffff;
-    text-decoration: none;
+    #account_log {
+    position: static;
+    text-align: center;
     padding: 10px;
+    }
+
+    nav li {
+        display: block;
+    }
+
+    nav li a {
+        padding: 10px;
+    }
+
+    .step, .swap-gallery div {
+        width: 80%;
+    }
 }
 
-footer a:hover {
-    text-decoration: underline;
+/* Media query for tablet viewport */
+@media screen and (min-width: 601px) and (max-width: 1024px) {
+
+    nav li a {
+        padding: 15px 20px;
+    }
+
+    .heading {
+        font-size: 1em;
+    }
+
+    #account_log {
+        position: static;
+        text-align: right;
+        padding: 10px;
+    }
 }
 
-footer .disclaimer,
-footer .copyright {
-    font-size: 0.8em;
+/* Style rule for keyboard accessibility */
+a:focus, button:focus, input:focus,
+select:focus, textarea:focus {
+    outline: 2px solid #43852e;
+    outline-offset: 3px;
 }
