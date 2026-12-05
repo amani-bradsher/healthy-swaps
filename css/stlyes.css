@@ -343,6 +343,8 @@ footer .copyright {
     box-sizing: border-box;
     padding: 10px;
     margin-bottom: 15px;
+    border: 1px solid #777;
+    border-radius: 5px;
 }
 
 .contact button {
@@ -388,8 +390,8 @@ img {
         padding: 10px;
     }
 
-    .step, .swap-gallery div {
-        width: 80%;
+    .step_G, .step_Y, .swap-gallery div {
+    width: 80%;
     }
 }
 
