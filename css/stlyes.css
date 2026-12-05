@@ -71,10 +71,218 @@ body {
     flex-direction: column;
 }
 
-/* Style rules for main content */
-main {
-    flex: 1;
+
+
+
+
+/* Style rules for homepage */
+.home {
+    text-align: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
 }
+
+.home h1, .home h2, .home h3 {
+    color: #43852e;
+    margin: 15px 0;
+}
+
+/* Style rules for food gallery */
+.food-gallery {
+    display: flex;
+    overflow-x: auto;
+    gap: 15px;
+}
+
+.food-card img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+}
+
+.food-card a {
+    color: #43852e;
+    text-decoration: none;
+}
+
+.steps {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.step {
+    border: 2px solid #43852e;
+    border-radius: 10px;
+    padding: 20px;
+    width: 250px;
+}
+
+/* Style rules for Start Swapping */
+.swap-button {
+    display: inline-block;
+    background-color: #43852e;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+}
+
+.swap-button:hover {
+    background-color: orange;
+}
+
+
+
+
+
+/* Style rules for Food Swaps page */
+.swaps {
+    text-align: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.swaps h1, .swaps h2 {
+    color: #43852e;
+    margin: 20px 0;
+}
+
+/* Food and restaurant links */
+.swap-options a {
+    display: inline-block;
+    background-color: #43852e;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.swap-options a:hover {
+    background-color: orange;
+}
+
+/* Search bar */
+.swaps input {
+    padding: 10px;
+    width: 80%;
+    max-width: 400px;
+    margin: 15px;
+}
+
+/* Food gallery */
+.swap-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.swap-gallery div {
+    border: 2px solid #43852e;
+    border-radius: 10px;
+    padding: 10px;
+    width: 220px;
+}
+
+.swap-gallery img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.swap-gallery p {
+    padding: 10px;
+}
+
+
+
+
+/* Style rules for About Us page */
+.about {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.about h1 {
+    text-align: center;
+    color: #43852e;
+}
+
+.about h3 {
+    color: #d0a841;
+    margin: 20px 0 10px;
+}
+
+
+
+.about ul {
+    margin: 15px 30px;
+    list-style-type: disc;
+}
+
+.swap-button {
+    display: inline-block;
+    background-color: #43852e;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.swap-button:hover {
+    background-color: orange;
+}
+
+
+
+
+
+/* Style rules for Contact page */
+.contact {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.contact h1, .contact h2 {
+    color: #43852e;
+    text-align: center;
+    margin: 15px 0;
+}
+
+/* Style rules for contact form */
+.contact form {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 2px solid #43852e;
+    border-radius: 10px;
+}
+
+.contact label {
+    display: block;
+    font-weight: bold;
+}
+
+.contact input, .contact select, .contact textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+.contact button {
+    border: none;
+    cursor: pointer;
+}
+
 
 
 /* Style rules for footer */
