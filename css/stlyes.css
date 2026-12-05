@@ -1,0 +1,110 @@
+
+/* CSS Reset */
+body, header, nav, main, footer, h1, h2, h3, p, div, ul, img,
+form, label, input, select, textarea, button {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/* Style rules for header */
+header {
+    background-color: #ffffff;
+    padding: 20px 0px 0px;
+    position: relative;
+}
+
+.heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 80px;
+    font-size: 1.25em;
+}
+
+.logo {
+    width: 135px;
+    height: auto;
+    margin: 0;
+    margin-right: -35px;
+    margin-left: 20px;
+}
+
+#account_log {
+    font-size: 1em;
+    color: #4d9237;
+    position: absolute;
+    top: 35px;
+    right: 20px;
+}
+
+/* Style rules for navigation */
+nav {
+    background-color: #43852e;
+}
+
+nav ul {
+    text-align: center;
+    list-style: none;
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav li a {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 20px 50px;
+    font-size: 1.5em;
+}
+
+nav li a:hover {
+    background-color: #326523;
+}
+
+/* Style rules for body */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Style rules for main content */
+main {
+    flex: 1;
+}
+
+
+/* Style rules for footer */
+footer {
+    background-color: #43852e;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+}
+
+footer h2 {
+    font-size: 1.5em;
+}
+
+footer p {
+    font-size: 0.9em;
+    padding: 5px;
+}
+
+footer a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+footer .disclaimer,
+footer .copyright {
+    font-size: 0.8em;
+}
